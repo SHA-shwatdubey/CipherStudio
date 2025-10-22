@@ -1,0 +1,18 @@
+{
+  "name": "cs",
+  "version": "1.0.0",
+  "description": "CipherStudio is a browser-based React IDE inspired by CodeSandbox and StackBlitz. It allows users to write, edit, and run React code directly in the browser, manage project files, and preview output instantly. The project includes a React frontend and a Node.js + Express backend, with optional MongoDB integration for persistent storage.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@codesandbox/sandpack-react": "^2.20.0",
+    "@monaco-editor/react": "^4.7.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
